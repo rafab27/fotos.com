@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Galeria</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Galeria</h1>
+
+<div class="grid">
+<img src="imagens/foto1.jpg">
+<img src="imagens/foto2.jpg">
+<img src="imagens/foto3.jpg">
+</div>
+
+<script>
+if(localStorage.getItem("liberado")!=="sim"){
+alert("Preencha os dados primeiro!");
+window.location.href="index.html";
+}
+</script>
+
+</body>
+</html>
